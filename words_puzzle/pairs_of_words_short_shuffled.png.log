@@ -1,0 +1,53 @@
+dot - graphviz version 9.0.0 (20230911.1827)
+Using render: cairo:cairo
+Using device: png:cairo:cairo
+libdir = "/opt/homebrew/Cellar/graphviz/9.0.0/lib/graphviz"
+Activated plugin library: libgvplugin_dot_layout.6.dylib
+Using layout: dot:dot_layout
+The plugin configuration file:
+	/opt/homebrew/Cellar/graphviz/9.0.0/lib/graphviz/config6
+		was successfully loaded.
+    render	:  cairo dot dot_json fig gd json json0 map mp pic pov ps quartz svg tk vrml xdot xdot_json
+    layout	:  circo dot fdp neato nop nop1 nop2 osage patchwork sfdp twopi
+    textlayout	:  textlayout
+    device	:  bmp canon cgimage cmap cmapx cmapx_np dot dot_json eps exr fig gd gd2 gif gv icns ico imap imap_np ismap jp2 jpe jpeg jpg json json0 kitty kittyz mp pct pdf pic pict plain plain-ext png pov ps ps2 psd sgi svg svgz tga tif tiff tk vrml vt vt-24bit wbmp webp xdot xdot1.2 xdot1.4 xdot_json
+    loadimage	:  (lib) bmp eps gd gd2 gif jpe jpeg jpg pdf png ps svg webp xbm
+pack info:
+  mode   undefined
+  size   0
+  flags  0
+  margin 8
+pack info:
+  mode   node
+  size   0
+  flags  0
+fontname: "Times-Roman" resolved to: (ps:pango  Times New Roman,  REGULAR) (PangoCairoCoreTextFont) "Times New Roman, 14" 
+network simplex:  67 nodes 80 edges maxiter=2147483647 balance=1
+network simplex: 67 nodes 80 edges 0 iter 0.00 sec
+Maxrank = 18, minrank = 0
+mincross: pass 0 iter 0 trying 0 cur_cross 37 best_cross 37
+mincross: pass 0 iter 1 trying 1 cur_cross 46 best_cross 37
+mincross: pass 0 iter 2 trying 2 cur_cross 37 best_cross 37
+mincross: pass 0 iter 3 trying 0 cur_cross 24 best_cross 24
+mincross: pass 1 iter 0 trying 0 cur_cross 26 best_cross 17
+mincross: pass 1 iter 1 trying 1 cur_cross 27 best_cross 17
+mincross: pass 1 iter 2 trying 2 cur_cross 34 best_cross 17
+mincross: pass 1 iter 3 trying 0 cur_cross 15 best_cross 15
+mincross: pass 2 iter 0 trying 0 cur_cross 9 best_cross 9
+mincross: pass 2 iter 1 trying 1 cur_cross 26 best_cross 9
+mincross: pass 2 iter 2 trying 2 cur_cross 31 best_cross 9
+mincross: pass 2 iter 3 trying 3 cur_cross 17 best_cross 9
+mincross: pass 2 iter 4 trying 4 cur_cross 17 best_cross 9
+mincross: pass 2 iter 5 trying 5 cur_cross 43 best_cross 9
+mincross: pass 2 iter 6 trying 6 cur_cross 39 best_cross 9
+mincross: pass 2 iter 7 trying 7 cur_cross 13 best_cross 9
+mincross: pass 2 iter 8 trying 8 cur_cross 13 best_cross 9
+mincross G: 9 crossings, 0.00 secs.
+network simplex:  325 nodes 475 edges maxiter=2147483647 balance=2
+network simplex: 100 
+network simplex: 325 nodes 475 edges 131 iter 0.00 sec
+routesplines: 87 edges, 365 boxes 0.00 sec
+Using render: cairo:cairo
+Using device: png:cairo:cairo
+dot: allocating a 10331K cairo image surface (1480 x 1787 pixels)
+gvRenderJobs G: 0.20 secs.

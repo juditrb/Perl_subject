@@ -1,0 +1,74 @@
+dot - graphviz version 9.0.0 (20230911.1827)
+Using render: cairo:cairo
+Using device: png:cairo:cairo
+libdir = "/opt/homebrew/Cellar/graphviz/9.0.0/lib/graphviz"
+Activated plugin library: libgvplugin_dot_layout.6.dylib
+Using layout: dot:dot_layout
+The plugin configuration file:
+	/opt/homebrew/Cellar/graphviz/9.0.0/lib/graphviz/config6
+		was successfully loaded.
+    render	:  cairo dot dot_json fig gd json json0 map mp pic pov ps quartz svg tk vrml xdot xdot_json
+    layout	:  circo dot fdp neato nop nop1 nop2 osage patchwork sfdp twopi
+    textlayout	:  textlayout
+    device	:  bmp canon cgimage cmap cmapx cmapx_np dot dot_json eps exr fig gd gd2 gif gv icns ico imap imap_np ismap jp2 jpe jpeg jpg json json0 kitty kittyz mp pct pdf pic pict plain plain-ext png pov ps ps2 psd sgi svg svgz tga tif tiff tk vrml vt vt-24bit wbmp webp xdot xdot1.2 xdot1.4 xdot_json
+    loadimage	:  (lib) bmp eps gd gd2 gif jpe jpeg jpg pdf png ps svg webp xbm
+pack info:
+  mode   undefined
+  size   0
+  flags  0
+  margin 8
+pack info:
+  mode   node
+  size   0
+  flags  0
+fontname: "Times-Roman" resolved to: (ps:pango  Times New Roman,  REGULAR) (PangoCairoCoreTextFont) "Times New Roman, 14" 
+network simplex:  393 nodes 627 edges maxiter=2147483647 balance=1
+network simplex: 393 nodes 627 edges 11 iter 0.00 sec
+Maxrank = 49, minrank = 0
+mincross: pass 0 iter 0 trying 0 cur_cross 7808 best_cross 7808
+mincross: pass 0 iter 1 trying 0 cur_cross 5570 best_cross 5570
+mincross: pass 0 iter 2 trying 0 cur_cross 3881 best_cross 3881
+mincross: pass 0 iter 3 trying 0 cur_cross 2802 best_cross 2802
+mincross: pass 1 iter 0 trying 0 cur_cross 8412 best_cross 2802
+mincross: pass 1 iter 1 trying 1 cur_cross 4897 best_cross 2802
+mincross: pass 1 iter 2 trying 2 cur_cross 4298 best_cross 2802
+mincross: pass 1 iter 3 trying 3 cur_cross 2876 best_cross 2802
+mincross: pass 2 iter 0 trying 0 cur_cross 2802 best_cross 2802
+mincross: pass 2 iter 1 trying 1 cur_cross 4238 best_cross 2802
+mincross: pass 2 iter 2 trying 2 cur_cross 4155 best_cross 2802
+mincross: pass 2 iter 3 trying 3 cur_cross 2799 best_cross 2799
+mincross: pass 2 iter 4 trying 4 cur_cross 2948 best_cross 2799
+mincross: pass 2 iter 5 trying 5 cur_cross 3505 best_cross 2799
+mincross: pass 2 iter 6 trying 6 cur_cross 3656 best_cross 2799
+mincross: pass 2 iter 7 trying 0 cur_cross 2425 best_cross 2425
+mincross: pass 2 iter 8 trying 1 cur_cross 2752 best_cross 2425
+mincross: pass 2 iter 9 trying 2 cur_cross 3480 best_cross 2425
+mincross: pass 2 iter 10 trying 3 cur_cross 3784 best_cross 2425
+mincross: pass 2 iter 11 trying 4 cur_cross 2546 best_cross 2425
+mincross: pass 2 iter 12 trying 5 cur_cross 2627 best_cross 2425
+mincross: pass 2 iter 13 trying 6 cur_cross 3286 best_cross 2425
+mincross: pass 2 iter 14 trying 7 cur_cross 3616 best_cross 2425
+mincross: pass 2 iter 15 trying 0 cur_cross 2350 best_cross 2350
+mincross: pass 2 iter 16 trying 1 cur_cross 2614 best_cross 2350
+mincross: pass 2 iter 17 trying 2 cur_cross 2979 best_cross 2350
+mincross: pass 2 iter 18 trying 3 cur_cross 3524 best_cross 2350
+mincross: pass 2 iter 19 trying 0 cur_cross 2327 best_cross 2327
+mincross: pass 2 iter 20 trying 1 cur_cross 2694 best_cross 2327
+mincross: pass 2 iter 21 trying 2 cur_cross 3092 best_cross 2327
+mincross: pass 2 iter 22 trying 3 cur_cross 3828 best_cross 2327
+mincross: pass 2 iter 23 trying 4 cur_cross 2553 best_cross 2327
+mincross G: 2325 crossings, 0.22 secs.
+network simplex:  7998 nodes 12064 edges maxiter=2147483647 balance=2
+network simplex: 100 200 300 400 500 600 700 800 900 1000 
+network simplex: 1100 1200 1300 1400 1500 1600 1700 1800 1900 2000 
+network simplex: 2100 2200 2300 2400 2500 2600 2700 2800 2900 3000 
+network simplex: 3100 3200 3300 3400 3500 3600 3700 3800 3900 4000 
+network simplex: 4100 4200 4300 4400 4500 4600 4700 4800 4900 5000 
+network simplex: 5100 5200 5300 5400 5500 5600 5700 5800 5900 6000 
+network simplex: 6100 
+network simplex: 7998 nodes 12064 edges 6107 iter 0.75 sec
+routesplines: 823 edges, 7429 boxes 0.07 sec
+Using render: cairo:cairo
+Using device: png:cairo:cairo
+dot: allocating a 151021K cairo image surface (8117 x 4763 pixels)
+gvRenderJobs G: 3.03 secs.
