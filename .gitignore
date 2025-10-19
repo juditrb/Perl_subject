@@ -1,0 +1,12 @@
+# Ignorar PDFs
+*.pdf
+
+# Ignorar archivos FASTA
+*.fasta
+*.fa
+
+# Ignorar CSV, TSV,TXT y GFF
+*.csv
+*.tsv
+*.txt
+*.gff
